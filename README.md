@@ -60,7 +60,7 @@ Android の Chrome、iPhone の Safari（iOS 16.4以降）、パソコンの Chr
 
 ## 関連リンク
 
-- 作品一覧（Notion）：準備中
+- 作品一覧（Notion）：https://unmarred-tailor-a76.notion.site/41e82b7a5046815d92c5caa2932b3dae
 - 高機能版（予定表の写真からまとめて読み取り・一括登録）：準備中
 
 ## 利用条件
